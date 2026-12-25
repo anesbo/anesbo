@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 24" width="1000" height="24" role="img" aria-label="Animated section divider">
+  <title>Section Divider</title>
+  <defs>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#1E293B" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.95"/>
+      <stop offset="88%" stop-color="#1E293B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="68%" stop-color="#818CF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="lineClip">
+      <rect x="24" y="4" width="952" height="16" rx="8"/>
+    </clipPath>
+
+    <filter id="pulseGlow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style><![CDATA[
+    @keyframes travel {
+      0% { transform: translateX(-240px); }
+      100% { transform: translateX(1020px); }
+    }
+    .pulse {
+      animation: travel 3.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+  ]]></style>
+
+  <!-- Base Dark Track -->
+  <rect x="24" y="11" width="952" height="2" rx="1" fill="url(#trackGrad)"/>
+
+  <!-- Center Micro Accent -->
+  <circle cx="500" cy="12" r="2.2" fill="#38BDF8" fill-opacity="0.55"/>
+
+  <!-- Traveling Cyan-to-Indigo Light Pulse -->
+  <g clip-path="url(#lineClip)">
+    <g class="pulse" filter="url(#pulseGlow)">
+      <rect x="0" y="10.5" width="220" height="3" rx="1.5" fill="url(#pulseGrad)"/>
+    </g>
+  </g>
+</svg>

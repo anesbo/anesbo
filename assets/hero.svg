@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="Anes Bouziad — University Informatics — GitHub Profile Banner">
+  <title>Anes Bouziad (@anesbo) — Born To Die</title>
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="998" height="318" rx="20" ry="20"/>
+    </clipPath>
+
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1222"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="48%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080E1D" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#0C1428" stop-opacity="0.90"/>
+    </linearGradient>
+
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#94A3B8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbMint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#34D399" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+
+    <radialGradient id="gridFade" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+    </radialGradient>
+
+    <mask id="gridMask">
+      <rect width="1000" height="320" fill="url(#gridFade)"/>
+    </mask>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#020617" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <style><![CDATA[
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    }
+
+    @keyframes driftA {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(42px, 22px); }
+    }
+    @keyframes driftB {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-38px, -24px); }
+    }
+    @keyframes driftC {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(28px, -26px); }
+    }
+    @keyframes scanBeam {
+      0% { transform: translateX(-340px); opacity: 0; }
+      12% { opacity: 1; }
+      88% { opacity: 1; }
+      100% { transform: translateX(1040px); opacity: 0; }
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.85; }
+      70% { transform: scale(2.35); opacity: 0; }
+      100% { transform: scale(2.35); opacity: 0; }
+    }
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes blinkCursor {
+      0%, 48% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .orb-a { animation: driftA 13s ease-in-out infinite; }
+    .orb-b { animation: driftB 16s ease-in-out infinite; }
+    .orb-c { animation: driftC 19s ease-in-out infinite; }
+    .beam { animation: scanBeam 5.5s ease-in-out infinite; }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRing 2.2s cubic-bezier(0.2, 0.7, 0.2, 1) infinite;
+    }
+    .terminal-float { animation: floatCard 6s ease-in-out infinite; }
+    .cursor { animation: blinkCursor 1.05s steps(1, end) infinite; }
+  ]]></style>
+
+  <!-- Main Glassmorphic Obsidian Card -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1000" height="320" fill="url(#bgGrad)"/>
+
+    <!-- Subtle Grid Overlay -->
+    <rect x="0" y="0" width="1000" height="320" fill="url(#gridPattern)" mask="url(#gridMask)"/>
+
+    <!-- Drifting Aurora Orbs -->
+    <circle class="orb-a" cx="155" cy="70" r="215" fill="url(#orbCyan)"/>
+    <circle class="orb-b" cx="845" cy="245" r="235" fill="url(#orbIndigo)"/>
+    <circle class="orb-c" cx="475" cy="300" r="190" fill="url(#orbMint)"/>
+
+    <!-- Top Glass Highlight -->
+    <rect x="0" y="1" width="1000" height="1" fill="#E2E8F0" fill-opacity="0.10"/>
+
+    <!-- Scanning Top Light Beam -->
+    <g class="beam">
+      <rect x="0" y="0" width="300" height="3" rx="1.5" fill="url(#beamGrad)" filter="url(#softGlow)"/>
+    </g>
+
+    <!-- LEFT CONTENT COLUMN -->
+    <g>
+      <!-- Status Badge -->
+      <rect x="44" y="40" width="286" height="30" rx="15" fill="#0F172A" fill-opacity="0.82" stroke="#34D399" stroke-opacity="0.32" stroke-width="1"/>
+      <circle class="pulse-ring" cx="62" cy="55" r="4" fill="#34D399"/>
+      <circle cx="62" cy="55" r="4" fill="#34D399"/>
+      <text x="76" y="59" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.9" fill="#A7F3D0">UNIVERSITY INFORMATICS • @ANESBO</text>
+
+      <!-- Gradient Display Title -->
+      <text x="44" y="132" class="sans" font-size="50" font-weight="800" letter-spacing="-1.2" fill="url(#titleGrad)">Anes Bouziad</text>
+
+      <!-- Subtitle / Motto -->
+      <text x="46" y="166" class="sans" font-size="16.5" font-weight="500" fill="#CBD5E1">
+        <tspan fill="#38BDF8" font-weight="600">Born To Die</tspan>
+        <tspan fill="#64748B">  •  </tspan>
+        <tspan fill="#CBD5E1">Web, Python &amp; Mobile Developer</tspan>
+      </text>
+
+      <!-- Language Pills -->
+      <g transform="translate(44, 194)">
+        <!-- TypeScript -->
+        <rect x="0" y="0" width="118" height="32" rx="10" fill="#0C1B33" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/>
+        <circle cx="17" cy="16" r="4" fill="#38BDF8"/>
+        <text x="29" y="20.5" class="mono" font-size="12.5" font-weight="600" fill="#E0F2FE">TypeScript</text>
+
+        <!-- Python -->
+        <rect x="128" y="0" width="92" height="32" rx="10" fill="#0B2223" fill-opacity="0.88" stroke="#34D399" stroke-opacity="0.38" stroke-width="1"/>
+        <circle cx="145" cy="16" r="4" fill="#34D399"/>
+        <text x="157" y="20.5" class="mono" font-size="12.5" font-weight="600" fill="#D1FAE5">Python</text>
+
+        <!-- Kotlin & Java -->
+        <rect x="230" y="0" width="142" height="32" rx="10" fill="#171936" fill-opacity="0.88" stroke="#818CF8" stroke-opacity="0.40" stroke-width="1"/>
+        <circle cx="247" cy="16" r="4" fill="#818CF8"/>
+        <text x="259" y="20.5" class="mono" font-size="12.5" font-weight="600" fill="#E0E7FF">Kotlin &amp; Java</text>
+      </g>
+
+      <!-- Profile Path -->
+      <g transform="translate(46, 266)">
+        <rect x="0" y="-17" width="174" height="26" rx="7" fill="#0B1324" fill-opacity="0.7" stroke="#334155" stroke-opacity="0.55" stroke-width="1"/>
+        <text x="14" y="0" class="mono" font-size="12.5" font-weight="500">
+          <tspan fill="#38BDF8">~</tspan><tspan fill="#64748B">/</tspan><tspan fill="#94A3B8">github.com/</tspan><tspan fill="#F1F5F9" font-weight="600">anesbo</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- RIGHT CONTENT COLUMN: FLOATING MACOS TERMINAL CARD -->
+    <g class="terminal-float" filter="url(#cardShadow)">
+      <rect x="546" y="38" width="412" height="244" rx="14" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.2"/>
+
+      <!-- Title Bar -->
+      <path d="M 560 38 H 944 A 14 14 0 0 1 958 52 V 72 H 546 V 52 A 14 14 0 0 1 560 38 Z" fill="#0F172A" fill-opacity="0.92"/>
+      <line x1="546" y1="72" x2="958" y2="72" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- macOS Traffic Lights -->
+      <circle cx="566" cy="55" r="5.2" fill="#FB7185"/>
+      <circle cx="584" cy="55" r="5.2" fill="#FBBF24"/>
+      <circle cx="602" cy="55" r="5.2" fill="#34D399"/>
+
+      <!-- Filename -->
+      <text x="752" y="59" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#94A3B8">anesbo.ts</text>
+
+      <!-- TS Tag -->
+      <rect x="920" y="46" width="26" height="18" rx="4" fill="#38BDF8" fill-opacity="0.15" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="933" y="58.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#38BDF8">TS</text>
+
+      <!-- Code Body -->
+      <g class="mono" font-size="12.2">
+        <!-- Line numbers -->
+        <text x="562" y="99" fill="#334155">1</text>
+        <text x="562" y="121" fill="#334155">2</text>
+        <text x="562" y="143" fill="#334155">3</text>
+        <text x="562" y="165" fill="#334155">4</text>
+        <text x="562" y="187" fill="#334155">5</text>
+        <text x="562" y="209" fill="#334155">6</text>
+
+        <!-- Code lines -->
+        <text x="582" y="99">
+          <tspan fill="#818CF8">const</tspan><tspan fill="#E2E8F0"> </tspan><tspan fill="#38BDF8">anesbo</tspan><tspan fill="#94A3B8"> = {</tspan>
+        </text>
+        <text x="598" y="121">
+          <tspan fill="#94A3B8">name: </tspan><tspan fill="#34D399">"Anes Bouziad"</tspan><tspan fill="#64748B">,</tspan>
+        </text>
+        <text x="598" y="143">
+          <tspan fill="#94A3B8">study: </tspan><tspan fill="#34D399">"University Informatics"</tspan><tspan fill="#64748B">,</tspan>
+        </text>
+        <text x="598" y="165">
+          <tspan fill="#94A3B8">stack: [</tspan><tspan fill="#7DD3FC">"TS"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#7DD3FC">"Python"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#7DD3FC">"Kotlin"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#7DD3FC">"Java"</tspan><tspan fill="#94A3B8">],</tspan>
+        </text>
+        <text x="598" y="187">
+          <tspan fill="#94A3B8">motto: </tspan><tspan fill="#F472B6">"Born To Die"</tspan>
+        </text>
+        <text x="582" y="209">
+          <tspan fill="#94A3B8">};</tspan>
+        </text>
+      </g>
+
+      <!-- Terminal Prompt Divider -->
+      <line x1="560" y1="232" x2="944" y2="232" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Prompt & Blinking Cyan Cursor -->
+      <text x="564" y="260" class="mono" font-size="12.5" font-weight="500">
+        <tspan fill="#34D399">❯ </tspan><tspan fill="#E2E8F0">git push </tspan><tspan fill="#38BDF8">origin main</tspan>
+      </text>
+      <rect class="cursor" x="724" y="247" width="8.5" height="16" rx="1.5" fill="#38BDF8"/>
+    </g>
+  </g>
+
+  <!-- Outer Crisp Border -->
+  <rect x="1" y="1" width="998" height="318" rx="20" ry="20" fill="none" stroke="url(#cardBorder)" stroke-width="1.5"/>
+</svg>

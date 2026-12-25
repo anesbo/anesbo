@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 140" width="1000" height="140" role="img" aria-label="Anes Bouziad (@anesbo) — Born To Die • Keep shipping.">
+  <title>Anes Bouziad (@anesbo) — Born To Die • Keep shipping.</title>
+  <defs>
+    <clipPath id="footerClip">
+      <rect x="1" y="1" width="998" height="138" rx="16" ry="16"/>
+    </clipPath>
+
+    <linearGradient id="footerBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <linearGradient id="waveCyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <linearGradient id="waveIndigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.03"/>
+    </linearGradient>
+
+    <linearGradient id="waveMint" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <linearGradient id="topGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style><![CDATA[
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    }
+
+    @keyframes waveFlowSlow {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-1000px); }
+    }
+    @keyframes waveFlowMid {
+      0% { transform: translateX(-1000px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes waveFlowFast {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-1000px); }
+    }
+
+    .wave-1 { animation: waveFlowSlow 18s linear infinite; }
+    .wave-2 { animation: waveFlowMid 14s linear infinite; }
+    .wave-3 { animation: waveFlowFast 11s linear infinite; }
+  ]]></style>
+
+  <g clip-path="url(#footerClip)">
+    <!-- Obsidian Background -->
+    <rect x="0" y="0" width="1000" height="140" fill="#070B14"/>
+    <rect x="0" y="1" width="1000" height="1.5" fill="url(#topGlow)"/>
+
+    <!-- Layer 1: Indigo Sine Wave (Back) -->
+    <g class="wave-1">
+      <path d="M 0 66 Q 125 36, 250 66 T 500 66 T 750 66 T 1000 66 T 1250 66 T 1500 66 T 1750 66 T 2000 66 V 140 H 0 Z" fill="url(#waveIndigo)"/>
+      <path d="M 0 66 Q 125 36, 250 66 T 500 66 T 750 66 T 1000 66 T 1250 66 T 1500 66 T 1750 66 T 2000 66" fill="none" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.5"/>
+    </g>
+
+    <!-- Layer 2: Cyan Sine Wave (Mid) -->
+    <g class="wave-2">
+      <path d="M 0 84 Q 125 58, 250 84 T 500 84 T 750 84 T 1000 84 T 1250 84 T 1500 84 T 1750 84 T 2000 84 V 140 H 0 Z" fill="url(#waveCyan)"/>
+      <path d="M 0 84 Q 125 58, 250 84 T 500 84 T 750 84 T 1000 84 T 1250 84 T 1500 84 T 1750 84 T 2000 84" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.6"/>
+    </g>
+
+    <!-- Layer 3: Mint Sine Wave (Front) -->
+    <g class="wave-3">
+      <path d="M 0 102 Q 125 82, 250 102 T 500 102 T 750 102 T 1000 102 T 1250 102 T 1500 102 T 1750 102 T 2000 102 V 140 H 0 Z" fill="url(#waveMint)"/>
+      <path d="M 0 102 Q 125 82, 250 102 T 500 102 T 750 102 T 1000 102 T 1250 102 T 1500 102 T 1750 102 T 2000 102" fill="none" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5"/>
+    </g>
+
+    <!-- Centered Glass Readability Pill + Monospace Footer Text -->
+    <rect x="265" y="50" width="470" height="40" rx="20" fill="#070B14" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1"/>
+    <text x="500" y="74.5" text-anchor="middle" class="mono" font-size="13.5" font-weight="600" fill="#E2E8F0">
+      <tspan fill="#F8FAFC">Anes Bouziad</tspan><tspan fill="#38BDF8"> (@anesbo)</tspan><tspan fill="#64748B"> — </tspan><tspan fill="#CBD5E1">Born To Die</tspan><tspan fill="#34D399"> • </tspan><tspan fill="#94A3B8">Keep shipping.</tspan>
+    </text>
+  </g>
+
+  <!-- Outer Crisp Border -->
+  <rect x="1" y="1" width="998" height="138" rx="16" ry="16" fill="none" stroke="url(#footerBorder)" stroke-width="1.2"/>
+</svg>

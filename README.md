@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Anes Bouziad (@anesbo) — Born To Die" />
+  <img src="./assets/hero.svg" width="100%" alt="Anes Bouziad (@anesbo) — University Informatics" />
 </div>
 
 <div align="center">
   <a href="https://github.com/anesbo">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&height=42&lines=Hi%2C+I%27m+Anes+Bouziad+(%40anesbo);University+Informatics+%E2%80%A2+Born+To+Die;TypeScript+%E2%80%A2+Python+%E2%80%A2+Kotlin+%E2%80%A2+Java;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Git+%26+GitHub" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&height=42&lines=Hi%2C+I%27m+Anes+Bouziad+(%40anesbo);University+Informatics+%E2%80%A2+Web%2C+Python+%26+Mobile;TypeScript+%E2%80%A2+Python+%E2%80%A2+Kotlin+%E2%80%A2+Java;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Git+%26+GitHub" alt="Typing SVG" />
   </a>
 </div>
 
@@ -35,7 +35,6 @@
 ### About Me
 
 - **Anes Bouziad** (`@anesbo`) — **University Informatics**
-- Motto: **Born To Die**
 - Building full-stack web apps, Python automation & scraping tools, and mobile/desktop software
 - Portfolio: [new-portfolio-swart-omega.vercel.app](https://new-portfolio-swart-omega.vercel.app/)
 - Active Collaborations: [`MohammedBoure/lok`](https://github.com/MohammedBoure/lok) · [`anesbo/workshop-`](https://github.com/anesbo/workshop-) · [`anesbo/ytmusic-app`](https://github.com/anesbo/ytmusic-app) · [`Lelonio/Square`](https://github.com/Lelonio/Square)
@@ -82,5 +81,5 @@
 <br />
 
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Anes Bouziad (@anesbo) — Born To Die • Keep shipping." />
+  <img src="./assets/footer.svg" width="100%" alt="Anes Bouziad (@anesbo) • Keep shipping." />
 </div>
